@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Garcias' Home — Uma família de aliança</title>
+  <meta name="description" content="Garcias' Home • Álbum interativo de casamento de Vinícius & Sophia. Uma família de aliança." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#FAF9F6" />
+
+  <!-- Preview elegante ao enviar o link no WhatsApp / Instagram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Garcias' Home — Uma família de aliança ✨" />
+  <meta property="og:description" content="Nosso álbum interativo de memórias • Vinícius & Sophia" />
+  <meta property="og:url" content="https://vinicius-garciaa.github.io/garcias-home/" />
+  <meta property="og:image" content="https://vinicius-garciaa.github.io/garcias-home/fotos/foto-10.jpg" />
+
+  <!-- Tipografia Editorial: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Ícone minimalista em SVG (Monograma V & S dourado) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FFFFFF' stroke='%23C5A059' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23C5A059'%3EV%26amp;S%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. TELA DE ABERTURA (SPLASH SCREEN MINIMALISTA — SEM FOTO E SEM BLUR) -->
+  <section id="splash-screen" class="splash" aria-label="Tela de abertura do álbum Garcias' Home">
+    <div class="splash__inner">
+      <div class="splash__ornament" aria-hidden="true">
+        <span class="splash__line"></span>
+        <span class="splash__diamond"></span>
+        <span class="splash__line"></span>
+      </div>
+
+      <h1 class="splash__title">Garcias' Home</h1>
+      <p class="splash__subtitle">Uma família de aliança</p>
+
+      <button id="btn-open-album" class="splash__button" type="button">
+        Abrir nosso álbum
+      </button>
+    </div>
+  </section>
+
+  <!-- SHELL PRINCIPAL (MOBILE FULL-WIDTH / DESKTOP MAX 480PX CENTRALIZADO) -->
+  <div id="app-shell" class="app-shell" aria-hidden="true">
+    <!-- Barra de Assinatura Editorial Superior -->
+    <header class="topbar">
+      <div class="topbar__inner">
+        <span class="topbar__signature">Garcias' Home</span>
+        <span class="topbar__date-tag">Aliança Eterna</span>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- 3. CABEÇALHO DE PERFIL (INSTAGRAM EDITORIAL) -->
+      <section class="profile" aria-label="Perfil do casal">
+        <div class="profile__top">
+          <!-- Círculo de perfil SEM foto: Monograma elegante V & S -->
+          <div class="profile__avatar-ring" aria-hidden="true">
+            <div class="profile__avatar">
+              <span class="profile__monogram">V <span>&amp;</span> S</span>
+            </div>
+          </div>
+
+          <!-- Usuário + Verificado Dourado + Contadores -->
+          <div class="profile__meta">
+            <div class="profile__handle-row">
+              <span class="profile__username">garcias.home</span>
+              <!-- Selo de Verificado Dourado (#C5A059) -->
+              <svg
+                class="verified-badge"
+                viewBox="0 0 24 24"
+                width="17"
+                height="17"
+                aria-label="Perfil verificado"
+                role="img"
+              >
+                <path
+                  fill="#C5A059"
+                  d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"
+                />
+              </svg>
+            </div>
+
+            <ul class="profile__stats" aria-label="Resumo da nossa história">
+              <li class="profile__stat">
+                <span class="profile__stat-value">&infin;</span>
+                <span class="profile__stat-label">Memórias</span>
+              </li>
+              <li class="profile__stat-divider" aria-hidden="true"></li>
+              <li class="profile__stat">
+                <span class="profile__stat-value">1,5</span>
+                <span class="profile__stat-label">Ano</span>
+              </li>
+              <li class="profile__stat-divider" aria-hidden="true"></li>
+              <li class="profile__stat">
+                <span class="profile__stat-value">1</span>
+                <span class="profile__stat-label">Aliança</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bio limpa e elegante -->
+        <div class="profile__bio">
+          <p class="profile__bio-text">Garcias' Home &bull; Uma família de aliança ✨</p>
+        </div>
+
+        <!-- Carrossel Horizontal de Destaques Circulares Minimalistas -->
+        <div class="highlights-wrapper">
+          <div
+            id="highlights-carousel"
+            class="highlights"
+            role="listbox"
+            aria-label="Filtrar memórias por destaque"
+          >
+            <!-- Renderizado dinamicamente via script.js a partir da configuração central -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. ABAS DE NAVEGAÇÃO COM INDICADOR DESLIZANTE -->
+      <nav class="tabs" role="tablist" aria-label="Seções do álbum">
+        <button
+          id="tab-btn-fotos"
+          class="tabs__btn is-active"
+          type="button"
+          role="tab"
+          aria-selected="true"
+          aria-controls="panel-fotos"
+          data-tab="fotos"
+        >
+          <svg class="tabs__icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1" />
+            <rect x="14" y="3" width="7" height="7" rx="1" />
+            <rect x="3" y="14" width="7" height="7" rx="1" />
+            <rect x="14" y="14" width="7" height="7" rx="1" />
+          </svg>
+          <span>Fotos</span>
+        </button>
+
+        <button
+          id="tab-btn-mural"
+          class="tabs__btn"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-mural"
+          data-tab="mural"
+        >
+          <svg class="tabs__icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Mural do Amor</span>
+        </button>
+
+        <!-- Indicador deslizante dourado -->
+        <span id="tabs-indicator" class="tabs__indicator" aria-hidden="true"></span>
+      </nav>
+
+      <!-- ABA 1: GRADE DE FOTOS (3 COLUNAS, 4:5, GAP 2PX) -->
+      <section
+        id="panel-fotos"
+        class="tab-panel is-active"
+        role="tabpanel"
+        aria-labelledby="tab-btn-fotos"
+      >
+        <!-- Barra discreta de filtro ativo (exibida apenas quando um destaque específico está filtrado) -->
+        <div id="active-filter-bar" class="filter-status" hidden>
+          <span id="active-filter-label" class="filter-status__label"></span>
+          <button id="btn-clear-filter" class="filter-status__clear" type="button">
+            Ver todas as fotos
+          </button>
+        </div>
+
+        <div id="photo-grid" class="photo-grid" aria-live="polite">
+          <!-- Fotos renderizadas dinamicamente via script.js -->
+        </div>
+      </section>
+
+      <!-- ABA 2: MURAL DO AMOR (ESTILO INSTAGRAM DIRECT EDITORIAL) -->
+      <section
+        id="panel-mural"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-btn-mural"
+        hidden
+      >
+        <div class="direct">
+          <div class="direct__header">
+            <div class="direct__identity">
+              <div class="mini-monogram" aria-hidden="true">V<span>&amp;</span>S</div>
+              <div class="direct__identity-text">
+                <div class="direct__name-row">
+                  <span class="direct__name">garcias.home</span>
+                  <svg class="verified-badge" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                    <path
+                      fill="#C5A059"
+                      d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"
+                    />
+                  </svg>
+                </div>
+                <span class="direct__sub">Carta aberta &bull; Nosso dia</span>
+              </div>
+            </div>
+
+            <button id="btn-replay-mural" class="direct__replay" type="button" title="Reproduzir mensagens novamente">
+              Reler
+            </button>
+          </div>
+
+          <div class="direct__timestamp">Hoje &bull; Com todo o meu amor</div>
+
+          <div id="direct-messages" class="direct__messages" aria-live="polite">
+            <!-- Balões e indicador "digitando..." inseridos em cascata via script.js -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="editorial-footer">
+      <span class="editorial-footer__line" aria-hidden="true"></span>
+      <p class="editorial-footer__signature">Garcias' Home</p>
+      <p class="editorial-footer__sub">Vinícius &amp; Sophia &bull; Uma família de aliança</p>
+    </footer>
+  </div>
+
+  <!-- MODAL ESTILO POST DO INSTAGRAM (100% NÍTIDO, SEM BLUR) -->
+  <div
+    id="post-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-username"
+    hidden
+  >
+    <div id="modal-backdrop" class="modal__backdrop"></div>
+
+    <article class="modal__card">
+      <!-- Cabeçalho do Post -->
+      <header class="modal__header">
+        <div class="modal__author">
+          <div class="mini-monogram" aria-hidden="true">V<span>&amp;</span>S</div>
+          <div class="modal__author-info">
+            <div class="modal__author-row">
+              <span id="modal-username" class="modal__username">garcias.home</span>
+              <svg class="verified-badge" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                <path
+                  fill="#C5A059"
+                  d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"
+                />
+              </svg>
+            </div>
+            <span id="modal-category" class="modal__location">Nosso Álbum</span>
+          </div>
+        </div>
+
+        <button id="btn-close-modal" class="modal__close" type="button" aria-label="Fechar foto">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </header>
+
+      <!-- Área da Foto com Double-Tap para Curtir + Navegação -->
+      <div id="modal-media-stage" class="modal__media">
+        <img id="modal-image" class="modal__img" src="" alt="" draggable="false" />
+
+        <!-- Coração animado central no double-tap -->
+        <div id="double-tap-heart" class="modal__heart-burst" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="84" height="84">
+            <path
+              fill="#D94352"
+              stroke="#FFFFFF"
+              stroke-width="1.4"
+              d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            />
+          </svg>
+        </div>
+
+        <!-- Setas discretas para navegar entre fotos -->
+        <button id="btn-prev-photo" class="modal__nav modal__nav--prev" type="button" aria-label="Foto anterior">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button id="btn-next-photo" class="modal__nav modal__nav--next" type="button" aria-label="Próxima foto">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Barra de Ações, Legenda e Data -->
+      <div class="modal__body">
+        <div class="modal__actions">
+          <button id="btn-like-modal" class="modal__like-btn" type="button" aria-label="Curtir memória" aria-pressed="false">
+            <svg class="modal__heart-icon" viewBox="0 0 24 24" width="24" height="24">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+              />
+            </svg>
+          </button>
+          <span id="modal-like-hint" class="modal__like-status">Toque duas vezes na foto para curtir</span>
+          <span id="modal-counter" class="modal__counter"></span>
+        </div>
+
+        <p class="modal__caption">
+          <strong class="modal__caption-user">garcias.home</strong>
+          <span id="modal-caption-text"></span>
+        </p>
+
+        <time id="modal-date" class="modal__date"></time>
+      </div>
+    </article>
+  </div>
+
+  <!-- 2. PLAYER FLUTUANTE (FUNDO BRANCO SÓLIDO #FFFFFF, BORDA FINA #EAE6DF, SEM BLUR) -->
+  <aside id="floating-player" class="player" aria-label="Player de música do álbum" hidden>
+    <audio id="bg-audio" preload="auto" loop></audio>
+
+    <div class="player__icon-wrap" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#C5A059" stroke-width="1.8">
+        <path d="M9 18V5l12-2v13" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="6" cy="18" r="3" />
+        <circle cx="18" cy="16" r="3" />
+      </svg>
+    </div>
+
+    <div class="player__info">
+      <span id="player-track-name" class="player__track"></span>
+    </div>
+
+    <!-- Equalizador animado de 3 barras -->
+    <div id="player-equalizer" class="equalizer" aria-hidden="true">
+      <span class="equalizer__bar"></span>
+      <span class="equalizer__bar"></span>
+      <span class="equalizer__bar"></span>
+    </div>
+
+    <button id="btn-toggle-audio" class="player__btn" type="button" aria-label="Pausar música">
+      <!-- Ícone Play -->
+      <svg id="icon-play" class="player__svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" hidden>
+        <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z" />
+      </svg>
+      <!-- Ícone Pause -->
+      <svg id="icon-pause" class="player__svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+        <rect x="6" y="4" width="4" height="16" rx="1" />
+        <rect x="14" y="4" width="4" height="16" rx="1" />
+      </svg>
+    </button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
