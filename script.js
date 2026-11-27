@@ -167,13 +167,90 @@ const FOTOS_ALBUM = [
     legenda: "Cada encontro encurtando a saudade até o dia de nunca mais dizer tchau.",
     focoGrade: "50% 40%",
   },
+  {
+    id: "foto-15",
+    arquivo: "fotos/foto-15.jpg",
+    categoria: "Nosso Dia",
+    data: "27 de Novembro de 2026",
+    legenda: "Assinando o nosso sim: o papel confirma diante dos homens a aliança que já havíamos firmado diante de Deus.",
+    focoGrade: "50% 52%",
+  },
+  {
+    id: "foto-16",
+    arquivo: "fotos/foto-16.jpg",
+    categoria: "Nosso Dia",
+    data: "27 de Novembro de 2026",
+    legenda: "Lendo juntos cada linha de um novo capítulo que começa hoje: a família Garcia.",
+    focoGrade: "50% 50%",
+  },
+  {
+    id: "foto-24",
+    arquivo: "fotos/foto-24.jpg",
+    categoria: "Viagens",
+    data: "Julho de 2025",
+    legenda: "De um fim de semana inesquecível em Fortal, onde cada abraço já tinha gosto de lar.",
+    focoGrade: "50% 35%",
+  },
+  {
+    id: "foto-23",
+    arquivo: "fotos/foto-23.jpg",
+    categoria: "Começo",
+    data: "30 de Julho de 2025",
+    legenda: "A caixinha do pedido que mudou as nossas vidas para sempre: chocolate, memórias e a nossa promessa.",
+    focoGrade: "50% 55%",
+  },
+  {
+    id: "foto-22",
+    arquivo: "fotos/foto-22.jpg",
+    categoria: "Começo",
+    data: "Julho de 2025",
+    legenda: "Um mês de julho atípico, sobrenatural e inesquecível na presença do Senhor.",
+    focoGrade: "50% 55%",
+  },
+  {
+    id: "foto-21",
+    arquivo: "fotos/foto-21.jpg",
+    categoria: "Começo",
+    data: "Julho de 2025",
+    legenda: "Mal sabíamos tudo o que viveríamos a partir daquele pedido — cada detalhe preparado por Deus.",
+    focoGrade: "50% 50%",
+  },
+  {
+    id: "foto-20",
+    arquivo: "fotos/foto-20.jpg",
+    categoria: "Começo",
+    data: "Julho de 2025",
+    legenda: "Entre risadas, cuidado e oração: gratidão total a Deus por construir a nossa história.",
+    focoGrade: "50% 50%",
+  },
+  {
+    id: "foto-19",
+    arquivo: "fotos/foto-19.jpg",
+    categoria: "Começo",
+    data: "2025",
+    legenda: "Eu te amo, minha nordestina ❤️ Quando o coração transborda e não dá mais para esconder.",
+    focoGrade: "50% 52%",
+  },
+  {
+    id: "foto-18",
+    arquivo: "fotos/foto-18.jpg",
+    categoria: "Viagens",
+    data: "2025",
+    legenda: "Tentamos não chorar nas despedidas e falhamos — mas hoje nunca mais precisaremos dizer tchau.",
+    focoGrade: "50% 48%",
+  },
+  {
+    id: "foto-17",
+    arquivo: "fotos/foto-17.jpg",
+    categoria: "Viagens",
+    data: "Novembro de 2026",
+    legenda: "Companheiros de cada embarque, de cada espera e de todas as viagens que ainda faremos juntos.",
+    focoGrade: "54% 45%",
+  },
 
   /* -------------------------------------------------------------------------
-   * Arquivos adicionais da pasta do Drive salvos em /fotos/ (capturas de tela
-   * brutas das mesmas imagens acima, preservadas localmente no projeto):
-   * - fotos/captura-instagram-01.jpg
-   * - fotos/captura-tela-01.jpg ... fotos/captura-tela-06.jpg
-   * Descomente ou adicione novos objetos aqui quando quiser incluir mais fotos!
+   * Para adicionar novas memórias manualmente no futuro, basta incluir a
+   * imagem em /fotos/ e adicionar um novo objeto acima seguindo o mesmo padrão!
    * ------------------------------------------------------------------------- */
 ];
 
